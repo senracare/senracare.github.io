@@ -11,7 +11,7 @@
 <link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Senra Home Care", "alternateName": "Senra", "url": "https://senracare.github.io/", "logo": "https://senracare.github.io/icon.png", "slogan": "Care that stays close.", "description": "Smart home care for elderly parents in the UAE: home sensors, fall alerts, medicine reminders and trained caregivers in one monthly plan.", "areaServed": ["Abu Dhabi", "Dubai", "United Arab Emirates"]}</script>
 </head><body>
 <header class="site"><div class="wrap"><nav><a class="logo" href="./" aria-label="Senra home"><img src="logo.png" alt="Senra Home Care" width="126" height="40"></a><div class="nav-links"><a href="how-it-works.html">How it works</a><a href="news.html">News</a><a href="faq.html">FAQ</a><a href="about.html" class=cur>About</a><a class="navbtn" href="https://forms.gle/meu932E8kyZzXKks6" target="_blank" rel="noopener">Join the pilot</a><button class="burger" aria-label="Open menu" aria-expanded="false" onclick="toggleMenu(this)"><span></span><span></span><span></span></button></div></nav></div><div class="mmenu" id="mmenu"><a href="index.html"><span>Home</span><small lang="ar" dir="rtl">الرئيسية</small></a><a href="how-it-works.html"><span>How it works</span><small lang="ar" dir="rtl">كيف تعمل</small></a><a href="news.html"><span>News</span><small lang="ar" dir="rtl">الأخبار</small></a><a href="faq.html"><span>FAQ</span><small lang="ar" dir="rtl">الأسئلة</small></a><a href="about.html"><span>About</span><small lang="ar" dir="rtl">من نحن</small></a><a class="navbtn" href="https://forms.gle/meu932E8kyZzXKks6" target="_blank" rel="noopener">Join the free pilot · انضم للتجربة</a></div></header>
@@ -77,12 +77,11 @@ document.querySelectorAll('#mmenu a').forEach(a=>a.addEventListener('click',()=>
 const hdr=document.querySelector('header.site');addEventListener('scroll',()=>hdr.classList.toggle('scrolled',scrollY>10),{passive:true});
 document.querySelectorAll('.visual').forEach(v=>{
  const hint=document.createElement('div');hint.className='drag-hint';hint.textContent='Drag the cards · اسحب البطاقات';v.appendChild(hint);setTimeout(()=>hint.style.opacity=0,5000);
- v.querySelectorAll('.float').forEach(c=>{let sx,sy,ox,oy;
-  c.addEventListener('pointerdown',e=>{e.preventDefault();c.setPointerCapture(e.pointerId);const vr=v.getBoundingClientRect(),cr=c.getBoundingClientRect();
-   ox=cr.left-vr.left;oy=cr.top-vr.top;sx=e.clientX;sy=e.clientY;c.style.left=ox+'px';c.style.top=oy+'px';c.style.right='auto';c.style.bottom='auto';c.classList.add('drag');hint.style.opacity=0});
-  c.addEventListener('pointermove',e=>{if(!c.classList.contains('drag'))return;const vr=v.getBoundingClientRect();
-   let x=ox+e.clientX-sx,y=oy+e.clientY-sy;x=Math.max(-20,Math.min(vr.width-c.offsetWidth+20,x));y=Math.max(-10,Math.min(vr.height-c.offsetHeight+10,y));c.style.left=x+'px';c.style.top=y+'px'});
-  const end=()=>c.classList.remove('drag');c.addEventListener('pointerup',end);c.addEventListener('pointercancel',end);});
+ v.querySelectorAll('.float').forEach(c=>{let sx,sy,bx=0,by=0,dx=0,dy=0,on=false,lim;
+  c.addEventListener('pointerdown',e=>{on=true;c.setPointerCapture(e.pointerId);sx=e.clientX;sy=e.clientY;bx=dx;by=dy;c.classList.add('drag');hint.style.opacity=0;
+   const vr=v.getBoundingClientRect(),cr=c.getBoundingClientRect();lim={l:vr.left-cr.left+dx-10,r:vr.right-cr.right+dx+10,t:vr.top-cr.top+dy-10,b:vr.bottom-cr.bottom+dy+10}});
+  c.addEventListener('pointermove',e=>{if(!on)return;e.preventDefault();dx=Math.max(lim.l,Math.min(lim.r,bx+e.clientX-sx));dy=Math.max(lim.t,Math.min(lim.b,by+e.clientY-sy));c.style.translate=dx+'px '+dy+'px'});
+  const end=()=>{on=false;c.classList.remove('drag')};c.addEventListener('pointerup',end);c.addEventListener('pointercancel',end);c.addEventListener('lostpointercapture',end);});
 });
 
 </script>
