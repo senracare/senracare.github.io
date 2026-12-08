@@ -168,4 +168,4 @@ header.site nav{padding:14px 0}
 @media(max-width:860px){.speak{grid-template-columns:1fr 1fr}}
 @media(max-width:520px){.speak{grid-template-columns:1fr}.langs button{padding:8px 11px}}
 @media(max-width:860px){.burger{display:flex}.nav-links .navbtn{display:none}.mmenu{display:flex}}
-@media(max-width:860px){.nav-links a:not(.navbtn){display:none}.foot a{margin:0 16px 0 0}.split2{grid-template-columns:1fr}.pv{grid-template-columns:1fr}.phone img,.p2 img{width:220px}.dt{gap:16px}.dt b{min-width:64px;font-size:21px}}
+@media(max-width:860px){.nav-links a:not(.navbtn){display:none}.foot a{display:inline-block;margin:0 6px 0 0;padding:10px 8px 10px 0;font-size:15px}.foot{padding-bottom:40px}.split2{grid-template-columns:1fr}.pv{grid-template-columns:1fr}.phone img,.p2 img{width:220px}.dt{gap:16px}.dt b{min-width:64px;font-size:21px}}
