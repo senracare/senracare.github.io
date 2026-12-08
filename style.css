@@ -149,7 +149,7 @@ header.site nav{padding:14px 0}
 .langs button[lang]{font-weight:700;font-size:14px}.langs button[lang=ur]{line-height:1.2;padding-top:6px;padding-bottom:10px}
 .langs button.on{background:#0A3438;color:#fff}
 #hx[dir=rtl] .langs{direction:ltr}
-#hx[lang=ur] h1{font-size:clamp(30px,4.4vw,50px);line-height:1.9}#hx[lang=ur] .lead{line-height:2.2}
+#hx[lang=ur] h1{font-size:clamp(28px,3.3vw,42px);line-height:1.85}#hx[lang=ur] h1 em{white-space:nowrap}#hx[lang=ur] .lead{line-height:2.2}
 #hx[lang=hi] h1{font-size:clamp(34px,4.4vw,54px)}#hx[lang=hi] h1,#hx[lang=hi] h1 em{font-family:"Noto Sans Devanagari",sans-serif;font-weight:600;font-style:normal;line-height:1.4}
 #hx[lang=ar] h1,#hx[lang=ar] h1 em{font-family:"Noto Naskh Arabic",serif;font-style:normal;line-height:1.5}
 #hx[lang=ur] h1 em{font-style:normal}
