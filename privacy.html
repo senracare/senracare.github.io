@@ -10,11 +10,11 @@
 <meta name="theme-color" content="#FBF9F3">
 <link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Senra Home Care", "alternateName": "Senra", "url": "https://senracare.github.io/", "logo": "https://senracare.github.io/icon.png", "slogan": "Care that stays close.", "description": "Smart home care for elderly parents in the UAE: home sensors, fall alerts, medicine reminders and trained caregivers in one monthly plan.", "areaServed": ["Abu Dhabi", "Dubai", "United Arab Emirates"]}</script>
 </head><body>
-<div class="wrap"><nav><a class="logo" href="./" aria-label="Senra home"><img src="logo.png" alt="Senra Home Care" width="126" height="40"></a><div class="nav-links"><a href="how-it-works.html">How it works</a><a href="news.html">News</a><a href="faq.html">FAQ</a><a href="about.html">About</a><a class="navbtn" href="https://forms.gle/meu932E8kyZzXKks6" target="_blank" rel="noopener">Join the pilot</a></div></nav></div>
+<header class="site"><div class="wrap"><nav><a class="logo" href="./" aria-label="Senra home"><img src="logo.png" alt="Senra Home Care" width="126" height="40"></a><div class="nav-links"><a href="how-it-works.html">How it works</a><a href="news.html">News</a><a href="faq.html">FAQ</a><a href="about.html">About</a><a class="navbtn" href="https://forms.gle/meu932E8kyZzXKks6" target="_blank" rel="noopener">Join the pilot</a><button class="burger" aria-label="Open menu" aria-expanded="false" onclick="toggleMenu(this)"><span></span><span></span><span></span></button></div></nav></div><div class="mmenu" id="mmenu"><a href="index.html"><span>Home</span><small lang="ar" dir="rtl">الرئيسية</small></a><a href="how-it-works.html"><span>How it works</span><small lang="ar" dir="rtl">كيف تعمل</small></a><a href="news.html"><span>News</span><small lang="ar" dir="rtl">الأخبار</small></a><a href="faq.html"><span>FAQ</span><small lang="ar" dir="rtl">الأسئلة</small></a><a href="about.html"><span>About</span><small lang="ar" dir="rtl">من نحن</small></a><a class="navbtn" href="https://forms.gle/meu932E8kyZzXKks6" target="_blank" rel="noopener">Join the free pilot · انضم للتجربة</a></div></header>
 <main>
 <section class="page-hero"><div class="wrap prose">
 <h1>Privacy</h1>
@@ -27,7 +27,7 @@
 <p>You can ask us to delete your answers at any time by replying to any email we send you.</p>
 </div></section>
 </main>
-<footer class="foot"><div class="wrap"><span>© 2026 Senra Home Care · Abu Dhabi, United Arab Emirates</span><div><a href="how-it-works.html">How it works</a><a href="news.html">News</a><a href="faq.html">FAQ</a><a href="about.html">About</a><a href="privacy.html">Privacy</a></div></div></footer>
+<footer class="foot"><div class="wrap"><span>© 2026 Senra Home Care · <span lang="ar" dir="rtl">سينرا للرعاية المنزلية</span> · Abu Dhabi, United Arab Emirates</span><div><a href="how-it-works.html">How it works</a><a href="news.html">News</a><a href="faq.html">FAQ</a><a href="about.html">About</a><a href="privacy.html">Privacy</a></div></div></footer>
 <div class="buddy" id="buddy" aria-hidden="true">
  <div class="bub" id="bub">Hi, I'm Amal. I keep your parents company.</div>
  <div class="bwrap"><img class="bimg" src="buddy.png" alt="" width="150" height="161"><span class="glow"></span></div>
@@ -46,14 +46,14 @@
 @keyframes fly{to{transform:translate(var(--x),-120px) scale(.6);opacity:0}}
 .bub{background:#fff;color:#0A3438;font:700 13px/1.45 Manrope,sans-serif;padding:12px 16px;border-radius:18px 18px 4px 18px;box-shadow:0 14px 34px rgba(10,52,56,.16);border:1px solid #E8EEEA;margin:0 60px 6px 0;max-width:230px;opacity:0;transform:translateY(8px) scale(.96);transition:.35s}
 .bub.on{opacity:1;transform:none}
-@media(max-width:600px){.bwrap,.bimg{width:104px}.buddy{right:10px;bottom:-18px}.bub{font-size:12px;max-width:180px;margin-right:36px}}
+@media(max-width:600px){.bwrap,.bimg{width:84px}.buddy{right:8px;bottom:-14px}.bub{font-size:12px;max-width:170px;margin-right:24px}.bub.on.hide{opacity:0}}
 @media(prefers-reduced-motion:reduce){.buddy,.bwrap,.glow{animation:none!important;transform:none}}
 </style>
 <script>
 (()=>{const b=document.getElementById('buddy'),u=document.getElementById('bub');
-const msgs=["Hi, I'm Amal. I keep your parents company.","Morning medicine taken. All good at home!","No cameras. Just care.","Join the pilot and get a free month."];let i=0;
-setTimeout(()=>u.classList.add('on'),2600);
-setInterval(()=>{u.classList.remove('on');setTimeout(()=>{i=(i+1)%msgs.length;u.textContent=msgs[i];u.classList.add('on')},400)},6500);
+const msgs=["Hi, I'm Amal. I keep your parents company.","Morning medicine taken. All good at home!","No cameras. Just care.","رعاية تبقى قريبة منك","Join the pilot and get a free month."];let i=0;
+setTimeout(()=>u.classList.add('on'),2600);if(innerWidth<600)setTimeout(()=>u.classList.add('hide'),7000);
+setInterval(()=>{u.classList.remove('on');setTimeout(()=>{i=(i+1)%msgs.length;u.textContent=msgs[i];u.classList.add('on')},400)},6500);b.addEventListener('click',()=>{u.classList.remove('hide');setTimeout(()=>{if(innerWidth<600)u.classList.add('hide')},4000)});
 b.addEventListener('click',e=>{b.classList.remove('love');void b.offsetWidth;b.classList.add('love');
 const r=b.querySelector('.bimg').getBoundingClientRect();
 for(let k=0;k<5;k++){const h=document.createElement('span');h.className='fh';h.textContent='♥';h.style.left=(r.left+r.width/2-8)+'px';h.style.top=(r.top+r.height*.7)+'px';h.style.setProperty('--x',(k*22-44)+'px');h.style.animationDelay=(k*.08)+'s';document.body.appendChild(h);setTimeout(()=>h.remove(),1700)}});})();
@@ -63,5 +63,18 @@ for(let k=0;k<5;k++){const h=document.createElement('span');h.className='fh';h.t
 const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(i%4)*90+'ms';io.observe(el)});
 setTimeout(()=>document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in')),2500);
+function toggleMenu(b){const m=document.getElementById('mmenu');const o=m.classList.toggle('open');b.classList.toggle('open',o);b.setAttribute('aria-expanded',o)}
+document.querySelectorAll('#mmenu a').forEach(a=>a.addEventListener('click',()=>{const b=document.querySelector('.burger');if(b&&b.classList.contains('open'))toggleMenu(b)}));
+const hdr=document.querySelector('header.site');addEventListener('scroll',()=>hdr.classList.toggle('scrolled',scrollY>10),{passive:true});
+document.querySelectorAll('.visual').forEach(v=>{
+ const hint=document.createElement('div');hint.className='drag-hint';hint.textContent='Drag the cards · اسحب البطاقات';v.appendChild(hint);setTimeout(()=>hint.style.opacity=0,5000);
+ v.querySelectorAll('.float').forEach(c=>{let sx,sy,ox,oy;
+  c.addEventListener('pointerdown',e=>{e.preventDefault();c.setPointerCapture(e.pointerId);const vr=v.getBoundingClientRect(),cr=c.getBoundingClientRect();
+   ox=cr.left-vr.left;oy=cr.top-vr.top;sx=e.clientX;sy=e.clientY;c.style.left=ox+'px';c.style.top=oy+'px';c.style.right='auto';c.style.bottom='auto';c.classList.add('drag');hint.style.opacity=0});
+  c.addEventListener('pointermove',e=>{if(!c.classList.contains('drag'))return;const vr=v.getBoundingClientRect();
+   let x=ox+e.clientX-sx,y=oy+e.clientY-sy;x=Math.max(-20,Math.min(vr.width-c.offsetWidth+20,x));y=Math.max(-10,Math.min(vr.height-c.offsetHeight+10,y));c.style.left=x+'px';c.style.top=y+'px'});
+  const end=()=>c.classList.remove('drag');c.addEventListener('pointerup',end);c.addEventListener('pointercancel',end);});
+});
+
 </script>
 </body></html>
