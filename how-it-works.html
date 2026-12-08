@@ -10,8 +10,8 @@
 <meta name="theme-color" content="#FBF9F3">
 <link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=5">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@500;600;700&family=Noto+Sans+Devanagari:wght@500;600;700&family=Noto+Nastaliq+Urdu:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=6">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Senra Home Care", "alternateName": "Senra", "url": "https://senracare.github.io/", "logo": "https://senracare.github.io/icon.png", "slogan": "Care that stays close.", "description": "Smart home care for elderly parents in the UAE: home sensors, fall alerts, medicine reminders and trained caregivers in one monthly plan.", "areaServed": ["Abu Dhabi", "Dubai", "United Arab Emirates"]}</script>
 </head><body>
 <header class="site"><div class="wrap"><nav><a class="logo" href="./" aria-label="Senra home"><img src="logo.png" alt="Senra Home Care" width="126" height="40"></a><div class="nav-links"><a href="how-it-works.html" class=cur>How it works</a><a href="news.html">News</a><a href="faq.html">FAQ</a><a href="about.html">About</a><a class="navbtn" href="https://forms.gle/meu932E8kyZzXKks6" target="_blank" rel="noopener">Join the pilot</a><button class="burger" aria-label="Open menu" aria-expanded="false" onclick="toggleMenu(this)"><span></span><span></span><span></span></button></div></nav></div><div class="mmenu" id="mmenu"><a href="index.html"><span>Home</span><small lang="ar" dir="rtl">الرئيسية</small></a><a href="how-it-works.html"><span>How it works</span><small lang="ar" dir="rtl">كيف تعمل</small></a><a href="news.html"><span>News</span><small lang="ar" dir="rtl">الأخبار</small></a><a href="faq.html"><span>FAQ</span><small lang="ar" dir="rtl">الأسئلة</small></a><a href="about.html"><span>About</span><small lang="ar" dir="rtl">من نحن</small></a><a class="navbtn" href="https://forms.gle/meu932E8kyZzXKks6" target="_blank" rel="noopener">Join the free pilot · انضم للتجربة</a></div></header>
@@ -90,5 +90,20 @@ document.querySelectorAll('.visual').forEach(v=>{
   const end=()=>{on=false;c.classList.remove('drag')};c.addEventListener('pointerup',end);c.addEventListener('pointercancel',end);c.addEventListener('lostpointercapture',end);});
 });
 
+const TR={
+en:{eb:"Launching in the UAE",h1:"Your parents, safe at home.",em:"Even when you can’t be there.",lead:"Smart home sensors, instant family alerts and trusted caregivers, in one simple monthly plan. So your parents keep their independence, and you keep your peace of mind.",b1:"Get a free month",b2:"See how it works",c1:"تنبيه فوري عند السقوط",c2:"الدواء في وقته",c3:"مقدمو رعاية موثوقون",c4:"تطبيق واحد للعائلة",cl:"ar"},
+ar:{eb:"قريباً في الإمارات",h1:"والداك بأمان في المنزل،",em:"حتى عندما لا تكون هناك.",lead:"مستشعرات منزلية ذكية، وتنبيهات فورية للعائلة، ومقدمو رعاية موثوقون، في خطة شهرية واحدة بسيطة. ليحافظ والداك على استقلاليتهما، وتحافظ أنت على راحة بالك.",b1:"احصل على شهر مجاني",b2:"كيف تعمل سينرا",c1:"تنبيه فوري عند السقوط",c2:"الدواء في وقته",c3:"مقدمو رعاية موثوقون",c4:"تطبيق واحد للعائلة",cl:"ar"},
+hi:{eb:"यूएई में जल्द शुरू",h1:"आपके माता-पिता, घर पर सुरक्षित।",em:"तब भी, जब आप वहाँ नहीं होते।",lead:"स्मार्ट होम सेंसर, परिवार को तुरंत अलर्ट और भरोसेमंद केयरगिवर, सब एक आसान मासिक प्लान में। ताकि आपके माता-पिता अपनी आज़ादी से जिएँ, और आप बेफ़िक्र रहें।",b1:"एक महीना मुफ़्त पाएँ",b2:"देखें यह कैसे काम करता है",c1:"गिरने पर तुरंत अलर्ट",c2:"दवा समय पर",c3:"भरोसेमंद केयरगिवर",c4:"पूरे परिवार के लिए एक ऐप",cl:"hi"},
+ur:{eb:"متحدہ عرب امارات میں جلد آغاز",h1:"آپ کے والدین، گھر پر محفوظ۔",em:"تب بھی، جب آپ وہاں نہ ہوں۔",lead:"اسمارٹ ہوم سینسر، خاندان کو فوری الرٹ اور بھروسے مند دیکھ بھال کرنے والے، سب ایک آسان ماہانہ پلان میں۔ تاکہ آپ کے والدین اپنی خودمختاری سے جئیں، اور آپ بےفکر رہیں۔",b1:"ایک مہینہ مفت حاصل کریں",b2:"دیکھیں یہ کیسے کام کرتا ہے",c1:"گرنے پر فوری الرٹ",c2:"دوا وقت پر",c3:"بھروسے مند دیکھ بھال",c4:"پورے خاندان کے لیے ایک ایپ",cl:"ur"}};
+const hx=document.getElementById('hx');
+function setLang(l){if(!hx||!TR[l])return;const t=TR[l];
+ hx.querySelectorAll('[data-t]').forEach(e=>e.textContent=t[e.dataset.t]);
+ if(l==='en'){hx.removeAttribute('lang');hx.removeAttribute('dir')}else{hx.lang=l;hx.dir=(l==='ar'||l==='ur')?'rtl':'ltr'}
+ const a=document.getElementById('arl');if(a)a.style.display=l==='en'?'':'none';
+ document.querySelectorAll('.card [data-t]').forEach(e=>{e.textContent=t[e.dataset.t];e.lang=t.cl;e.dir=(t.cl==='hi')?'ltr':'rtl'});
+ hx.querySelectorAll('.langs button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));
+ try{localStorage.setItem('senra-lang',l)}catch(e){}}
+if(hx){hx.querySelectorAll('.langs button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.l)));
+ let s=null;try{s=localStorage.getItem('senra-lang')}catch(e){}if(s&&s!=='en')setLang(s);}
 </script>
 </body></html>

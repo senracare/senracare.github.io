@@ -10,8 +10,8 @@
 <meta name="theme-color" content="#FBF9F3">
 <link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=5">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@500;600;700&family=Noto+Sans+Devanagari:wght@500;600;700&family=Noto+Nastaliq+Urdu:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=6">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Senra Home Care", "alternateName": "Senra", "url": "https://senracare.github.io/", "logo": "https://senracare.github.io/icon.png", "slogan": "Care that stays close.", "description": "Smart home care for elderly parents in the UAE: home sensors, fall alerts, medicine reminders and trained caregivers in one monthly plan.", "areaServed": ["Abu Dhabi", "Dubai", "United Arab Emirates"]}</script>
 </head><body>
 <header class="site"><div class="wrap"><nav><a class="logo" href="./" aria-label="Senra home"><img src="logo.png" alt="Senra Home Care" width="126" height="40"></a><div class="nav-links"><a href="how-it-works.html">How it works</a><a href="news.html">News</a><a href="faq.html">FAQ</a><a href="about.html">About</a><a class="navbtn" href="https://forms.gle/meu932E8kyZzXKks6" target="_blank" rel="noopener">Join the pilot</a><button class="burger" aria-label="Open menu" aria-expanded="false" onclick="toggleMenu(this)"><span></span><span></span><span></span></button></div></nav></div><div class="mmenu" id="mmenu"><a href="index.html"><span>Home</span><small lang="ar" dir="rtl">الرئيسية</small></a><a href="how-it-works.html"><span>How it works</span><small lang="ar" dir="rtl">كيف تعمل</small></a><a href="news.html"><span>News</span><small lang="ar" dir="rtl">الأخبار</small></a><a href="faq.html"><span>FAQ</span><small lang="ar" dir="rtl">الأسئلة</small></a><a href="about.html"><span>About</span><small lang="ar" dir="rtl">من نحن</small></a><a class="navbtn" href="https://forms.gle/meu932E8kyZzXKks6" target="_blank" rel="noopener">Join the free pilot · انضم للتجربة</a></div></header>
@@ -19,11 +19,11 @@
 
 <div class="wrap">
 <div class="hero">
-<div class="reveal"><span class="eyebrow"><span class="pulse"></span>Launching in the UAE</span>
-<h1>Your parents, safe at home. <em>Even when you can’t be there.</em></h1>
-<span class="ar-line" lang="ar" dir="rtl">والداك بأمان في المنزل، حتى عندما لا تكون هناك</span>
-<p class="lead">Smart home sensors, instant family alerts and trusted caregivers, in one simple monthly plan. So your parents keep their independence, and you keep your peace of mind.</p>
-<div class="row"><a class="b1" href="https://forms.gle/meu932E8kyZzXKks6" target="_blank" rel="noopener">Get a free month</a><a class="b2" href="how-it-works.html">See how it works</a></div></div>
+<div class="reveal" id="hx"><div class="langs" role="group" aria-label="Language"><button data-l="en" class="on">English</button><button data-l="ar" lang="ar">العربية</button><button data-l="hi" lang="hi">हिन्दी</button><button data-l="ur" lang="ur">اردو</button></div><span class="eyebrow"><span class="pulse"></span><span data-t="eb">Launching in the UAE</span></span>
+<h1><span data-t="h1">Your parents, safe at home.</span> <em data-t="em">Even when you can’t be there.</em></h1>
+<span class="ar-line" id="arl" lang="ar" dir="rtl">والداك بأمان في المنزل، حتى عندما لا تكون هناك</span>
+<p class="lead" data-t="lead">Smart home sensors, instant family alerts and trusted caregivers, in one simple monthly plan. So your parents keep their independence, and you keep your peace of mind.</p>
+<div class="row"><a class="b1" href="https://forms.gle/meu932E8kyZzXKks6" target="_blank" rel="noopener" data-t="b1">Get a free month</a><a class="b2" href="how-it-works.html" data-t="b2">See how it works</a></div></div>
 <div class="visual reveal"><div class="photo" role="img" aria-label="A caregiver holding hands with an elderly woman at home"></div>
 <div class="float f1"><span class="chip" style="background:#F6ECD2"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8A6A1E" stroke-width="2.5" stroke-linecap="round"><path d="M5 12l5 5L20 7"/></svg></span><b style="display:inline">Morning medicine taken</b></div>
 <div class="float f3"><b>All good at home</b><span>Living room · 2 min ago</span></div>
@@ -39,10 +39,10 @@
 <h2 class="reveal">Care that notices before something goes wrong.</h2>
 <p class="sub reveal">Most care starts after a fall or a missed dose. Ours is built to catch the small signs early.</p>
 <div class="grid">
-<div class="card reveal"><div class="ic" style="background:#FFE4EC"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C0265A" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 17h.01"/></svg></div><h3>Fall alerts in seconds</h3><span class="ar" lang="ar" dir="rtl">تنبيه فوري عند السقوط</span><p>If a parent falls or stops moving, the family and our care team know right away.</p></div>
-<div class="card reveal"><div class="ic" style="background:#FFF3D6"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#9A6700" stroke-width="2" stroke-linecap="round"><rect x="3" y="8" width="18" height="8" rx="4"/><path d="M12 8v8"/></svg></div><h3>Medicine on time</h3><span class="ar" lang="ar" dir="rtl">الدواء في وقته</span><p>Gentle voice reminders, and a note to the family if a dose is missed.</p></div>
-<div class="card reveal"><div class="ic" style="background:#DCEEEA"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0A4F52" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="7" r="4"/><path d="M5 21a7 7 0 0 1 14 0"/></svg></div><h3>Trusted caregivers</h3><span class="ar" lang="ar" dir="rtl">مقدمو رعاية موثوقون</span><p>Verified, trained caregivers visit on the days you choose, for help and company.</p></div>
-<div class="card reveal"><div class="ic" style="background:#F6ECD2"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#8A6A1E" stroke-width="2" stroke-linecap="round"><path d="M3 11 12 4l9 7v9H3z"/></svg></div><h3>One app for the family</h3><span class="ar" lang="ar" dir="rtl">تطبيق واحد للعائلة</span><p>See how your parent’s day is going, from anywhere in the world.</p></div>
+<div class="card reveal"><div class="ic" style="background:#FFE4EC"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C0265A" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 17h.01"/></svg></div><h3>Fall alerts in seconds</h3><span class="ar" lang="ar" dir="rtl" data-t="c1">تنبيه فوري عند السقوط</span><p>If a parent falls or stops moving, the family and our care team know right away.</p></div>
+<div class="card reveal"><div class="ic" style="background:#FFF3D6"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#9A6700" stroke-width="2" stroke-linecap="round"><rect x="3" y="8" width="18" height="8" rx="4"/><path d="M12 8v8"/></svg></div><h3>Medicine on time</h3><span class="ar" lang="ar" dir="rtl" data-t="c2">الدواء في وقته</span><p>Gentle voice reminders, and a note to the family if a dose is missed.</p></div>
+<div class="card reveal"><div class="ic" style="background:#DCEEEA"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0A4F52" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="7" r="4"/><path d="M5 21a7 7 0 0 1 14 0"/></svg></div><h3>Trusted caregivers</h3><span class="ar" lang="ar" dir="rtl" data-t="c3">مقدمو رعاية موثوقون</span><p>Verified, trained caregivers visit on the days you choose, for help and company.</p></div>
+<div class="card reveal"><div class="ic" style="background:#F6ECD2"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#8A6A1E" stroke-width="2" stroke-linecap="round"><path d="M3 11 12 4l9 7v9H3z"/></svg></div><h3>One app for the family</h3><span class="ar" lang="ar" dir="rtl" data-t="c4">تطبيق واحد للعائلة</span><p>See how your parent’s day is going, from anywhere in the world.</p></div>
 </div></div></section>
 <section style="background:#F3F6F2"><div class="wrap split">
 <div class="img2 reveal" role="img" aria-label="Hands of a young person holding an elderly hand"></div>
@@ -53,6 +53,17 @@
 <div class="fact"><b>Yumnak</b><span>Dubai Health’s senior-care service, launched November 2026</span></div>
 </div></div></div></section>
 
+<section id="languages"><div class="wrap">
+<div class="center reveal"><span class="kicker">Your language</span><h2>Talk to us in the language you think in.</h2>
+<p class="sub">Our care team replies by chat and email in English, Arabic, Hindi and Urdu.</p></div>
+<div class="speak">
+<div class="sp reveal"><span class="ln">English</span><p>Hello. How can we help your family today?</p></div>
+<div class="sp reveal" dir="rtl"><span class="ln" lang="ar">العربية</span><p lang="ar">مرحباً، كيف يمكننا مساعدة عائلتك اليوم؟</p></div>
+<div class="sp reveal"><span class="ln" lang="hi">हिन्दी</span><p lang="hi">नमस्ते, आज हम आपके परिवार की कैसे मदद कर सकते हैं?</p></div>
+<div class="sp reveal" dir="rtl"><span class="ln" lang="ur">اردو</span><p lang="ur">السلام علیکم، آج ہم آپ کے خاندان کی کیسے مدد کر سکتے ہیں؟</p></div>
+</div>
+<p class="note center">Chat or email only, so you always have every answer in writing.</p>
+</div></section>
 <section class="dark"><div class="wrap">
 <div class="center reveal"><span class="kicker">The Senra app<span class="ar-k" lang="ar" dir="rtl">تطبيق سينرا</span></span><h2>Her whole day, without calling ten times.</h2>
 <p class="sub">One calm screen for the family. One simple screen for your parent, in Arabic and English.</p></div>
@@ -173,5 +184,20 @@ document.querySelectorAll('.visual').forEach(v=>{
   const end=()=>{on=false;c.classList.remove('drag')};c.addEventListener('pointerup',end);c.addEventListener('pointercancel',end);c.addEventListener('lostpointercapture',end);});
 });
 
+const TR={
+en:{eb:"Launching in the UAE",h1:"Your parents, safe at home.",em:"Even when you can’t be there.",lead:"Smart home sensors, instant family alerts and trusted caregivers, in one simple monthly plan. So your parents keep their independence, and you keep your peace of mind.",b1:"Get a free month",b2:"See how it works",c1:"تنبيه فوري عند السقوط",c2:"الدواء في وقته",c3:"مقدمو رعاية موثوقون",c4:"تطبيق واحد للعائلة",cl:"ar"},
+ar:{eb:"قريباً في الإمارات",h1:"والداك بأمان في المنزل،",em:"حتى عندما لا تكون هناك.",lead:"مستشعرات منزلية ذكية، وتنبيهات فورية للعائلة، ومقدمو رعاية موثوقون، في خطة شهرية واحدة بسيطة. ليحافظ والداك على استقلاليتهما، وتحافظ أنت على راحة بالك.",b1:"احصل على شهر مجاني",b2:"كيف تعمل سينرا",c1:"تنبيه فوري عند السقوط",c2:"الدواء في وقته",c3:"مقدمو رعاية موثوقون",c4:"تطبيق واحد للعائلة",cl:"ar"},
+hi:{eb:"यूएई में जल्द शुरू",h1:"आपके माता-पिता, घर पर सुरक्षित।",em:"तब भी, जब आप वहाँ नहीं होते।",lead:"स्मार्ट होम सेंसर, परिवार को तुरंत अलर्ट और भरोसेमंद केयरगिवर, सब एक आसान मासिक प्लान में। ताकि आपके माता-पिता अपनी आज़ादी से जिएँ, और आप बेफ़िक्र रहें।",b1:"एक महीना मुफ़्त पाएँ",b2:"देखें यह कैसे काम करता है",c1:"गिरने पर तुरंत अलर्ट",c2:"दवा समय पर",c3:"भरोसेमंद केयरगिवर",c4:"पूरे परिवार के लिए एक ऐप",cl:"hi"},
+ur:{eb:"متحدہ عرب امارات میں جلد آغاز",h1:"آپ کے والدین، گھر پر محفوظ۔",em:"تب بھی، جب آپ وہاں نہ ہوں۔",lead:"اسمارٹ ہوم سینسر، خاندان کو فوری الرٹ اور بھروسے مند دیکھ بھال کرنے والے، سب ایک آسان ماہانہ پلان میں۔ تاکہ آپ کے والدین اپنی خودمختاری سے جئیں، اور آپ بےفکر رہیں۔",b1:"ایک مہینہ مفت حاصل کریں",b2:"دیکھیں یہ کیسے کام کرتا ہے",c1:"گرنے پر فوری الرٹ",c2:"دوا وقت پر",c3:"بھروسے مند دیکھ بھال",c4:"پورے خاندان کے لیے ایک ایپ",cl:"ur"}};
+const hx=document.getElementById('hx');
+function setLang(l){if(!hx||!TR[l])return;const t=TR[l];
+ hx.querySelectorAll('[data-t]').forEach(e=>e.textContent=t[e.dataset.t]);
+ if(l==='en'){hx.removeAttribute('lang');hx.removeAttribute('dir')}else{hx.lang=l;hx.dir=(l==='ar'||l==='ur')?'rtl':'ltr'}
+ const a=document.getElementById('arl');if(a)a.style.display=l==='en'?'':'none';
+ document.querySelectorAll('.card [data-t]').forEach(e=>{e.textContent=t[e.dataset.t];e.lang=t.cl;e.dir=(t.cl==='hi')?'ltr':'rtl'});
+ hx.querySelectorAll('.langs button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));
+ try{localStorage.setItem('senra-lang',l)}catch(e){}}
+if(hx){hx.querySelectorAll('.langs button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.l)));
+ let s=null;try{s=localStorage.getItem('senra-lang')}catch(e){}if(s&&s!=='en')setLang(s);}
 </script>
 </body></html>
