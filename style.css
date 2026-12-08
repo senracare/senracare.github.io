@@ -153,6 +153,11 @@ header.site nav{padding:14px 0}
 #hx[lang=hi] h1{font-size:clamp(34px,4.4vw,54px)}#hx[lang=hi] h1,#hx[lang=hi] h1 em{font-family:"Noto Sans Devanagari",sans-serif;font-weight:600;font-style:normal;line-height:1.4}
 #hx[lang=ar] h1,#hx[lang=ar] h1 em{font-family:"Noto Naskh Arabic",serif;font-style:normal;line-height:1.5}
 #hx[lang=ur] h1 em{font-style:normal}
+.support{display:inline-flex;align-items:center;flex-wrap:wrap;margin-top:22px;padding:9px 16px;border-radius:999px;background:#fff;border:1px solid #E8E1CF;font-size:14px;font-weight:700;color:#0A3438;line-height:1.6}
+.support .dot{width:8px;height:8px;border-radius:50%;background:#B8893A;margin-right:9px}
+.support [lang=ur]{line-height:1.4}
+.support .lg{unicode-bidi:isolate;margin-inline-end:6px}.support i{font-style:normal;color:#B8893A;margin-inline-end:6px}
+.support .dot{margin:0;margin-inline-end:9px}
 .speak{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px}
 .sp{background:#fff;border:1px solid #E8EEEA;border-radius:24px;padding:26px 24px;transition:transform .35s,box-shadow .35s}
 .sp:hover{transform:translateY(-5px);box-shadow:0 22px 44px rgba(10,52,56,.08)}
