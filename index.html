@@ -141,14 +141,17 @@
 @keyframes fly{to{transform:translate(var(--x),-120px) scale(.6);opacity:0}}
 .bub{background:#fff;color:#0A3438;font:700 13px/1.45 Manrope,sans-serif;padding:12px 16px;border-radius:18px 18px 4px 18px;box-shadow:0 14px 34px rgba(10,52,56,.16);border:1px solid #E8EEEA;margin:0 60px 6px 0;max-width:230px;opacity:0;transform:translateY(8px) scale(.96);transition:.35s}
 .bub.on{opacity:1;transform:none}
-@media(max-width:600px){.bwrap,.bimg{width:84px}.buddy{right:8px;bottom:-14px}.bub{font-size:12px;max-width:170px;margin-right:24px}.bub.on.hide{opacity:0}}
+@media(max-width:600px){.bwrap,.bimg{width:84px}.buddy{right:8px;bottom:-14px}.bub{font-size:12px;max-width:170px;margin-right:24px}.bub.on.hide{opacity:0}.buddy.tuck{transform:translateY(62%)!important;transition:transform .35s ease}.buddy{transition:transform .35s ease}}
 @media(prefers-reduced-motion:reduce){.buddy,.bwrap,.glow{animation:none!important;transform:none}}
 </style>
 <script>
 (()=>{const b=document.getElementById('buddy'),u=document.getElementById('bub');
 const msgs=["Hi, I'm Amal. I keep your parents company.","Morning medicine taken. All good at home!","No cameras. Just care.","رعاية تبقى قريبة منك","Join the pilot and get a free month."];let i=0;
-setTimeout(()=>u.classList.add('on'),2600);if(innerWidth<600)setTimeout(()=>u.classList.add('hide'),7000);
-setInterval(()=>{u.classList.remove('on');setTimeout(()=>{i=(i+1)%msgs.length;u.textContent=msgs[i];u.classList.add('on')},400)},6500);b.addEventListener('click',()=>{u.classList.remove('hide');setTimeout(()=>{if(innerWidth<600)u.classList.add('hide')},4000)});
+const mob=()=>innerWidth<600;
+function say(){u.textContent=msgs[i];u.classList.add('on');u.classList.remove('hide')}
+if(!mob()){setTimeout(say,2600);setInterval(()=>{u.classList.remove('on');setTimeout(()=>{i=(i+1)%msgs.length;say()},400)},6500)}
+let ht;b.addEventListener('click',()=>{if(!mob())return;clearTimeout(ht);say();ht=setTimeout(()=>{u.classList.add('hide');i=(i+1)%msgs.length},3500)});
+let st;addEventListener('scroll',()=>{if(!mob())return;b.classList.add('tuck');u.classList.add('hide');clearTimeout(st);st=setTimeout(()=>b.classList.remove('tuck'),900)},{passive:true});
 b.addEventListener('click',e=>{b.classList.remove('love');void b.offsetWidth;b.classList.add('love');
 const r=b.querySelector('.bimg').getBoundingClientRect();
 for(let k=0;k<5;k++){const h=document.createElement('span');h.className='fh';h.textContent='♥';h.style.left=(r.left+r.width/2-8)+'px';h.style.top=(r.top+r.height*.7)+'px';h.style.setProperty('--x',(k*22-44)+'px');h.style.animationDelay=(k*.08)+'s';document.body.appendChild(h);setTimeout(()=>h.remove(),1700)}});})();
