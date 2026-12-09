@@ -178,6 +178,11 @@ header.site nav{padding:14px 0}
 .acta h3{font-family:Fraunces,serif;font-weight:600;font-size:22px;color:#fff}.acta p{color:#D6E8E5!important;margin:8px 0 16px}
 .acta a.b1{background:#fff;color:#0A3438!important}
 .acta a.lk{color:#F2E2B6!important;font-weight:800;margin-left:14px}
+.qlang{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:18px}.qlang a{padding:7px 13px;border-radius:999px;border:1px solid #E3EBE7;background:#fff;color:#51666A;font-weight:800;font-size:14px;text-decoration:none}.qlang a.on{background:#0A3438;color:#fff;border-color:#0A3438}
+.qz[dir=rtl] .qlang{direction:rtl}.qz[lang=ar] h1,.qz[lang=ar] h2,.qz[lang=ar] h3{font-family:"Noto Naskh Arabic",serif;letter-spacing:0}
+.qz[lang=ur] h1,.qz[lang=ur] h2,.qz[lang=ur] h3{font-family:"Noto Nastaliq Urdu",serif;letter-spacing:0;line-height:2}.qz[lang=hi] h1,.qz[lang=hi] h2,.qz[lang=hi] h3{font-family:"Noto Sans Devanagari",sans-serif;letter-spacing:0;line-height:1.45}
+.qz[lang=ur] .qa button{font-family:"Noto Nastaliq Urdu",serif;line-height:2}.qz[lang=hi] .qa button{font-family:"Noto Sans Devanagari",sans-serif}.qz[lang=ar] .qa button{font-family:"Noto Naskh Arabic",serif}
+.qz[dir=rtl] .prose ul{padding-left:0;padding-right:22px}
 
 .bl{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:30px}
 .bc{display:flex;flex-direction:column;gap:10px;background:#fff;border:1px solid #E8EEEA;border-radius:24px;padding:26px;text-decoration:none;color:inherit;transition:transform .35s,box-shadow .35s}
